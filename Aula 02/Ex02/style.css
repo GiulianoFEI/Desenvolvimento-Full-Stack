@@ -1,0 +1,23 @@
+#menu{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+h1{
+    text-align: center;
+}
+
+h1:hover{
+    color: rgb(0, 153, 255);
+    transition: all 0.25s;
+}
+
+a{
+    font-size: 25px;
+    text-decoration: none;
+    color: black;
+}
+
+table{
+    border: 2px solid black;
+}
