@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap');
+
+body{
+    background-color: lightgray;
+}
+
+h2, p{
+    text-align: center;
+}
+
+p{
+    color: blueviolet;
+}
+
+.menu_images{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: bisque;
+    color: green;
+    font-size:30px;
+    border: solid 5px #000096;
+}
+
+.menu_images img{
+    width: 300px;
+}
+
+.navbar{
+    background-color: lightskyblue;
+    height: 120px;
+}
+
+.navbar-text{
+    display: flex;
+    justify-content: space-between;
+    justify-self: center;
+    align-items: center;
+    width: 500px;
+    height: 100%;
+}
+
+.navbar-text a{
+    color: darkred;
+    text-decoration: none;
+}
+.livros{
+    width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    justify-self: center;
+}
+
+.livros img{
+    width: 300px;
+    height: auto;
+}
+
+.iframe{
+    width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    justify-self: center;
+}
+
+table{
+    display: flex;
+    justify-self: center;
+    border-collapse: collapse;
+    margin: 5% 0;
+    border: dashed red;
+}
+
+table tr, td{
+    width: 200px;
+    height: 50px;
+    border: solid #ff0000 2px;
+    border-spacing: 5px;
+    color: #000000;
+    text-align: center;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    background-color: bisque;
+    width: 100%;
+    height: 200px;
+    padding: 20px;
+}
+
+.footer p{
+    display: flex;
+    align-items: center;
+    font-size: 40px;
+    font-family: 'Comic Relief';
+    color: #000000;
+}
+
+span{
+    color: red;
+}
